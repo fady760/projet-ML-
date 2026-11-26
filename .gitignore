@@ -1,0 +1,23 @@
+# Byte-compiled / caches Python
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Tests & couverture
+.pytest_cache/
+.coverage
+htmlcov/
+.tox/
+
+# Environnements virtuels & variables secrètes
+venv/
+.venv/
+env/
+.env
+.env.*
+
+# IDE / OS
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db

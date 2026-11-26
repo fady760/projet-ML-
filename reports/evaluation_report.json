@@ -1,0 +1,300 @@
+{
+  "best_model": "Hybride Sémantique + LR",
+  "classes": [
+    "negatif",
+    "neutre",
+    "positif"
+  ],
+  "train_samples": 24,
+  "train_accuracy": 1.0,
+  "train_f1_macro": 1.0,
+  "confusion_matrix_train": [
+    [
+      8,
+      0,
+      0
+    ],
+    [
+      0,
+      8,
+      0
+    ],
+    [
+      0,
+      0,
+      8
+    ]
+  ],
+  "classification_report_train": {
+    "negatif": {
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1-score": 1.0,
+      "support": 8.0
+    },
+    "neutre": {
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1-score": 1.0,
+      "support": 8.0
+    },
+    "positif": {
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1-score": 1.0,
+      "support": 8.0
+    },
+    "accuracy": 1.0,
+    "macro avg": {
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1-score": 1.0,
+      "support": 24.0
+    },
+    "weighted avg": {
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1-score": 1.0,
+      "support": 24.0
+    }
+  },
+  "model_comparison": [
+    {
+      "name": "Baseline TF-IDF + LR",
+      "mode": "baseline",
+      "cv4_accuracy": 0.3333,
+      "loo_accuracy": 0.1667,
+      "unseen_accuracy": 0.4
+    },
+    {
+      "name": "Baseline TF-IDF + LinearSVC",
+      "mode": "baseline",
+      "cv4_accuracy": 0.3333,
+      "loo_accuracy": 0.25,
+      "unseen_accuracy": 0.4
+    },
+    {
+      "name": "TF-IDF + Lexique FR + LR",
+      "mode": "tfidf_lex",
+      "cv4_accuracy": 1.0,
+      "loo_accuracy": 1.0,
+      "unseen_accuracy": 0.9333
+    },
+    {
+      "name": "Embeddings MiniLM + LR",
+      "mode": "embeddings",
+      "cv4_accuracy": 0.7083,
+      "loo_accuracy": 0.7917,
+      "unseen_accuracy": 1.0
+    },
+    {
+      "name": "Hybride Sémantique + LR",
+      "mode": "hybrid_semantic",
+      "cv4_accuracy": 1.0,
+      "loo_accuracy": 1.0,
+      "unseen_accuracy": 1.0
+    },
+    {
+      "name": "Hybride Sémantique + CalibratedSVC",
+      "mode": "hybrid_semantic",
+      "cv4_accuracy": 1.0,
+      "loo_accuracy": 1.0,
+      "unseen_accuracy": 1.0
+    }
+  ],
+  "multimodal_evaluation": {
+    "images": {
+      "count": 9,
+      "accuracy_expected_text": 1.0,
+      "accuracy_real_ocr": 1.0,
+      "ocr_wer": 0.0563,
+      "confusion_matrix_ocr": [
+        [
+          3,
+          0,
+          0
+        ],
+        [
+          0,
+          3,
+          0
+        ],
+        [
+          0,
+          0,
+          3
+        ]
+      ],
+      "ocr_texts": [
+        "AVIS CLIENT VÉRIFIÉ — %%% x x Livraison express et produit parfait ! Je recommanderai sans hésiter.",
+        "RECLAMATION COMMANDE #9921 Colis ouvert et article manquant. Service client injoignable, inadmissible !",
+        "SUIVI DE LIVRAISON #4510 Votre colis a été déposé en point relais. Poids du paquet : 1,2 kg.",
+        "POST RESEAU SOCIAL — @ClientHeureux Incroyable qualité pour ce prix ! Merci pour la rapidité d'expédition.",
+        "CAPTURE D'ECRAN — RETOUR PRODUIT L'appareil ne s'allume plus après 2 jours. Très mauvaise expérience d'achat.",
+        "FICHE PRODUIT — SPÉCIFICATIONS Modèle standard livré avec câble USB. Dimensions : 20 x 15 x 5 cm.",
+        "NOTE DE SATISFACTION : 10/10 Superbe finition et emballage impeccable. Une boutique en ligne trés fiable.",
+        "TICKET DE CAISSE / LITIGE Erreur de facturation : montant débité deux fois. Aucun remboursement reçu à ce jour.",
+        "CONFIRMATION DE RECEPTION Commande #7783 bien réceptionnée. Statut : Livraison terminée."
+      ],
+      "predictions_ocr": [
+        "positif",
+        "negatif",
+        "neutre",
+        "positif",
+        "negatif",
+        "neutre",
+        "positif",
+        "negatif",
+        "neutre"
+      ],
+      "references": [
+        "positif",
+        "negatif",
+        "neutre",
+        "positif",
+        "negatif",
+        "neutre",
+        "positif",
+        "negatif",
+        "neutre"
+      ]
+    },
+    "audios": {
+      "count": 9,
+      "accuracy_expected_text": 1.0,
+      "accuracy_real_asr": 1.0,
+      "asr_wer": 0.1368,
+      "confusion_matrix_asr": [
+        [
+          3,
+          0,
+          0
+        ],
+        [
+          0,
+          3,
+          0
+        ],
+        [
+          0,
+          0,
+          3
+        ]
+      ],
+      "asr_texts": [
+        "Bonjour, je suis vraiment ravie de ma commande, le produit est magnifique et livré très vite.",
+        "C'est scandaleux ! J'ai reçu un article défectueux et personne ne répond à téléphone.",
+        "Bonjour, je confirme avoir bien reçu mon colis aujourd'hui comme indiqué sur le suivi.",
+        "Excellent rapport qualité prix, je recommande cette boutique les yeux fermés.",
+        "Très mécontent de la livraison. Le carton était écrasé et l'objet est inutilisable.",
+        "Le produit correspond à la description sur le site, la taille est conforme.",
+        "Bravo aux services clients pour sa réactivité et sa gentillesse, 5 étoiles !",
+        "Je demande le remboursement immédiat. Le produit ne fonctionne pas du tout.",
+        "Collier récupéré en boutique ce matin, tout est conforme au bon de commande."
+      ],
+      "predictions_asr": [
+        "positif",
+        "negatif",
+        "neutre",
+        "positif",
+        "negatif",
+        "neutre",
+        "positif",
+        "negatif",
+        "neutre"
+      ],
+      "references": [
+        "positif",
+        "negatif",
+        "neutre",
+        "positif",
+        "negatif",
+        "neutre",
+        "positif",
+        "negatif",
+        "neutre"
+      ]
+    },
+    "unseen_generalization": {
+      "count": 15,
+      "accuracy": 1.0,
+      "samples": [
+        {
+          "texte": "je deteste ce produit",
+          "expected": "negatif",
+          "predicted": "negatif"
+        },
+        {
+          "texte": "je déteste ce produit, c'est une honte !",
+          "expected": "negatif",
+          "predicted": "negatif"
+        },
+        {
+          "texte": "j'adore ce produit, il est génial !",
+          "expected": "positif",
+          "predicted": "positif"
+        },
+        {
+          "texte": "horrible expérience, plus jamais",
+          "expected": "negatif",
+          "predicted": "negatif"
+        },
+        {
+          "texte": "service client fantastique, merci beaucoup",
+          "expected": "positif",
+          "predicted": "positif"
+        },
+        {
+          "texte": "le colis a été livré mardi matin",
+          "expected": "neutre",
+          "predicted": "neutre"
+        },
+        {
+          "texte": "le produit fonctionne correctement",
+          "expected": "neutre",
+          "predicted": "neutre"
+        },
+        {
+          "texte": "pas mal du tout, je suis content",
+          "expected": "positif",
+          "predicted": "positif"
+        },
+        {
+          "texte": "je ne recommande pas du tout cet article",
+          "expected": "negatif",
+          "predicted": "negatif"
+        },
+        {
+          "texte": "pire achat de ma vie, à éviter absolument",
+          "expected": "negatif",
+          "predicted": "negatif"
+        },
+        {
+          "texte": "rien à signaler, conforme à la commande",
+          "expected": "neutre",
+          "predicted": "neutre"
+        },
+        {
+          "texte": "c'est nul",
+          "expected": "negatif",
+          "predicted": "negatif"
+        },
+        {
+          "texte": "tres moyen",
+          "expected": "neutre",
+          "predicted": "neutre"
+        },
+        {
+          "texte": "magnifique je recommande",
+          "expected": "positif",
+          "predicted": "positif"
+        },
+        {
+          "texte": "arnaque totale fuyez",
+          "expected": "negatif",
+          "predicted": "negatif"
+        }
+      ]
+    }
+  }
+}
